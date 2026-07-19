@@ -1,0 +1,12 @@
+  api_key: "4XHb11blcKndUBDG7X98HR0EV8vUfZ3oeJ2AAFKZFj7dWpvcfx5KFtqXCa43oD30"
+  private_key_path: "/home/trueorfalse/quant-fable/action/test1/ed25519_testnet.pem"
+  private_key_passphrase: ""
+  ws_api_url: "wss://ws-api.testnet.binance.vision/ws-api/v3"
+  recv_window: 5000
+
+  type: "LIMIT"
+  time_in_force: "GTC"
+  max_signal_delay_ms: 2000
+
+  level: "info"
+  format: "json"

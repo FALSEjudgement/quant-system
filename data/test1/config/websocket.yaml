@@ -1,0 +1,14 @@
+  base_url: "wss://stream.binance.com:9443"
+  stream_path: "/stream?streams="
+  kline_interval: "1s"
+  read_timeout_sec: 60
+  handshake_timeout_sec: 10
+
+symbols:
+
+
+  key_prefix: "kline:1s:"
+  maxlen: 120
+
+  error_only: true
+  output: "stderr"

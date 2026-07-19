@@ -1,0 +1,8 @@
+  network: "unix"
+  unix_socket: "/tmp/redis.sock"
+  addr: "127.0.0.1:6379"
+  password: ""
+  db: 0
+  pool_size: 10
+  write_timeout_ms: 500
+  ping_timeout_ms: 1000

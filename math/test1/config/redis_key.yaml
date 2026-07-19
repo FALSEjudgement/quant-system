@@ -1,0 +1,13 @@
+  kline_stream: "binance:spot:kline:BTCUSDT:1m"
+  account_hash: "binance:spot:account"
+  signal_channel: "strategy:signal"
+
+  buffer_size: 200
+  cold_start_count: 200
+  read_count: 50
+  read_block_ms: 5000
+  max_delay_ms: 10000
+  account_poll_interval_s: 0.5
+  account_wait_timeout_s: 10
+  reconnect_base_s: 1
+  reconnect_max_s: 30

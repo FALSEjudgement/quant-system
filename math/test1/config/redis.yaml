@@ -1,0 +1,4 @@
+  password: ""
+  socket_timeout: 10
+  socket_connect_timeout: 5
+  decode_responses: true

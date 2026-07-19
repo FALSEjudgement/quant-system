@@ -1,0 +1,6 @@
+  network: "unix"
+  socket_path: "/tmp/redis.sock"
+
+  signal_stream_key: "signal:stream"
+  account_hash_key: "account:spot"
+  signal_channel: "signal:channel"
