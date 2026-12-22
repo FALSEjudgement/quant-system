@@ -8,7 +8,7 @@ This project is a modular, multi-process quantitative trading system built aroun
 
 ### Overall Architecture
 
-![Overall Architecture](./System_structure.jpg)
+![Overall Architecture](./System_structure.JPG)
 *Figure 1: Overall system architecture*
 
 The system is composed of three independent processes:
